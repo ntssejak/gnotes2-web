@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Gnotes2 개인정보 취급방침</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin:0; font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif; background:#fff; color:#202124; line-height:1.8; }
+  header { background:#1a73e8; color:#fff; padding:36px 20px; text-align:center; }
+  header h1 { margin:0; font-size:24px; }
+  main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+  h2 { font-size:18px; margin-top:32px; }
+  table { border-collapse:collapse; width:100%; margin:12px 0; }
+  th, td { border:1px solid #dadce0; padding:8px 12px; font-size:14px; text-align:left; }
+  th { background:#f1f3f4; }
+  .meta { color:#5f6368; font-size:14px; }
+  a { color:#1a73e8; }
+</style>
+</head>
+<body>
+<header><h1>Gnotes2 — 개인정보 취급방침</h1></header>
+<main>
+  <p class="meta">시행일: 2026-12-08 · 마지막 개정: 2026-12-08</p>
+
+  <h2>1. 개요</h2>
+  <p>Gnotes2("본 앱")는 사용자의 <b>자신의 구글 드라이브</b>를 데이터 저장소로 사용하는 마크다운 노트 앱입니다.
+  본 앱은 별도의 개발자 서버를 운영하지 않으며, 노트 데이터를 개발자가 수집·보관하지 않습니다.</p>
+
+  <h2>2. 수집·이용하는 정보</h2>
+  <table>
+    <tr><th>항목</th><th>내용</th><th>이용 목적</th></tr>
+    <tr>
+      <td>구글 계정 식별 정보(이메일 주소)</td>
+      <td>로그인한 계정의 표시용 이메일</td>
+      <td>로그인 상태 표시, 노트 데이터가 어느 계정에 속하는지 확인</td>
+    </tr>
+    <tr>
+      <td>OAuth 액세스/리프레시 토큰</td>
+      <td>Google Drive API 호출에 필요한 인증 토큰</td>
+      <td>사용자의 드라이브에 노트 읽기/쓰기</td>
+    </tr>
+    <tr>
+      <td>노트 내용(제목, 본문 마크다운)</td>
+      <td>사용자가 작성한 노트 데이터</td>
+      <td>사용자의 자신의 드라이브에 저장·동기화</td>
+    </tr>
+  </table>
+  <p>토큰은 <b>각 사용자 기기(안드로이드 내부 저장소 / Windows 사용자 컴퓨터)에만 저장</b>되며, 개발자나 제3자에게 전송되지 않습니다.</p>
+
+  <h2>3. 접근하는 Google Drive 위치</h2>
+  <p>본 앱은 <code>https://www.googleapis.com/auth/drive.appdata</code>와 <code>https://www.googleapis.com/auth/drive.file</code> 스코프만 요청하며, 접근할 수 있는 위치는 다음으로 한정됩니다.</p>
+  <ul>
+    <li><b>앱 데이터 영역(appDataFolder)</b> — 본 앱 전용 숨김 폴더(다른 앱과 사용자에게 보이지 않음)</li>
+    <li><b><code>DriveNote</code> 폴더</b> — 본 앱이 사용자 드라이브에 만든 폴더와 그 안의 노트 파일</li>
+  </ul>
+  <p>드라이브의 그 외 모든 파일·폴더에 대한 열람, 수정, 삭제 권한은 없습니다.</p>
+
+  <h2>4. 제3자 제공</h2>
+  <p>노트 데이터·계정 정보는 개발자에게 제출되지 않으며, 어떤 제3자에게도 제공·판매되지 않습니다.
+  Google Drive API를 통해 Google(구글)과 통신하는 것만 일어납니다.</p>
+
+  <h2>5. 삭제 및 철회</h2>
+  <ul>
+    <li>앱 내 [설정 → 로그아웃]을 실행하면 기기에 저장된 로그인 토큰이 즉시 삭제됩니다.</li>
+    <li>드라이브에 저장된 노트 데이터는 구글 드라이브에서 <code>DriveNote</code> 폴더를 삭제하거나
+      구글 계정의 "액세스 권한이 있는 서비스"에서 본 앱 권한을 철회하면 더 이상 앱이 접근하지 않습니다.</li>
+  </ul>
+
+  <h2>6. Google의 제약 준수</h2>
+  <p>본 앱은 Google API 서비스 사용자 데이터 정책(제3자 전송 제한 포함)을 준수합니다.
+  드라이브 API 데이터는 사용자 요청 기능 제공 목적 외에 사용하지 않습니다.</p>
+
+  <h2>7. 문의</h2>
+  <p>개인정보 관련 문의는 앱 배포자에게 연락해 주세요.
+  앱 소개는 <a href="index.html">홈페이지</a>를 참고하세요.</p>
+</main>
+</body>
+</html>
