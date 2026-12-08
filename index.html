@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Gnotes2 — 내 구글드라이브 노트 앱</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin:0; font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif; background:#f6f8fc; color:#202124; line-height:1.7; }
+  header { background:#1a73e8; color:#fff; padding:48px 20px; text-align:center; }
+  header h1 { margin:0 0 8px; font-size:30px; }
+  header p { margin:0; opacity:.92; }
+  main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+  h2 { font-size:20px; margin-top:36px; border-bottom:2px solid #e8eaed; padding-bottom:8px; }
+  ul { padding-left:22px; }
+  li { margin:6px 0; }
+  .card { background:#fff; border:1px solid #e0e0e0; border-radius:12px; padding:18px 20px; margin:14px 0; }
+  footer { text-align:center; color:#80868b; font-size:13px; padding:24px; border-top:1px solid #e8eaed; }
+  a { color:#1a73e8; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Gnotes2</h1>
+  <p>구글 계정 하나로, 내 구글드라이브에 노트를 저장하는 마크다운 노트 앱</p>
+</header>
+<main>
+  <h2>Gnotes2란?</h2>
+  <div class="card">
+    <p>Gnotes2는 별도의 서버 계정 없이 <b>각 사용자의 구글 드라이브</b>를 데이터 저장소로 사용하는 노트 앱입니다.
+    안드로이드 앱과 Windows 프로그램(윈도우 툴)에서 모두 사용할 수 있으며, 같은 구글 계정으로 로그인하면
+    두 기기 사이에서 노트가 자동으로 동기화됩니다.</p>
+  </div>
+  <h2>주요 기능</h2>
+  <ul>
+    <li><b>내 드라이브에 저장</b> — 노트는 내 구글 드라이브의 전용 폴더(<code>DriveNote</code>)와
+      앱 전용 숨김 영역(appData)에 저장되며, 앱 개발자의 서버에는 저장되지 않습니다.</li>
+    <li><b>마크다운 편집기</b> — 굵게/기울임/제목/목록/체크박스/코드 등 마크다운 문법과 미리보기를 지원합니다.</li>
+    <li><b>자동 동기화</b> — 로그인 시, 그리고 노트 저장·목록 열람 시 자동으로 구글 드라이브와 동기화됩니다.</li>
+    <li><b>개인/일반 노트</b> — 나에게만 보이는 개인 노트와, 일반 노트 폴더(드라이브에서 직접 열람 가능)를 함께 제공합니다.</li>
+  </ul>
+  <h2>권한(스코프) 안내</h2>
+  <div class="card">
+    <p>Gnotes2는 로그인 시 다음 Google Drive 권한을 요청합니다:</p>
+    <ul>
+      <li><code>drive.appdata</code> — 앱 전용 숨김 영역에 노트 데이터 읽기/쓰기</li>
+      <li><code>drive.file</code> — 앱이 만든 파일(<code>DriveNote</code> 폴더의 노트 파일)만 읽기/쓰기</li>
+    </ul>
+    <p>이 외의 드라이브 파일은 열람·수정하지 않습니다.</p>
+  </div>
+  <h2>문의</h2>
+  <p>앱에 관한 문의는 배포자에게 연락해 주세요. 개인정보 처리에 관한 내용은
+  <a href="privacy.html">개인정보 취급방침</a>을 참고하세요.</p>
+</main>
+<footer>© Gnotes2 · 이 앱은 Google의 서비스가 아닌 독립적인 앱입니다.</footer>
+</body>
+</html>
